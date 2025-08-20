@@ -13,7 +13,7 @@ Basic SID (Sound) Programs
 70 FOR W=1 TO 250:NEXT
 80 POKE 54276,16
 
-===================================================
+
 5 REM "Strange Sound"
 10 SO=54272
 15 FORP=135 TO 255
@@ -23,7 +23,7 @@ Basic SID (Sound) Programs
 35 NEXT
 40 GOTO 15
 
-===================================================
+
 5 REM "Computer Speech" (in binary)
 10 SO=54272:WF=17
 15 FORP=135 TO 255
@@ -34,9 +34,9 @@ Basic SID (Sound) Programs
 40 GOTO 15
 
 
-Change this line for longer delay
+REM Change this line for longer delay
 32 RT=RT+P/8^2
-====================================================
+
 5 REM "Ring Tone"
 10 S=54272
 20 FORI=0TO24:POKES+I,0:NEXT I
@@ -53,7 +53,6 @@ Change this line for longer delay
 110 POKE S+4,16+4
 120 POKE S+24,0
 
-======================================================
 5 REM "Engine" / "Factory Sound"
 10 FOR L=54272 TO 54296:POKEL,0:NEXT
 20 S=54272
@@ -72,7 +71,8 @@ Change this line for longer delay
 5 REM "Gunshot"
 Change this line for longer sound
 35 POKES+24,X
-======================================================
+
+
 5 REM "Bouncing Ball"
 10 FOR L=54272 TO 54296:POKEL,0:NEXT
 20 S=54272
@@ -90,7 +90,8 @@ Change this line for longer sound
 94 TD=TD+4:IF TD>40 THEN TD=0
 95 DL=INT(DL/2)*2
 100 GOTO 30
-=====================================================
+
+
 5 REM "Alarm"
 10 FOR L=54272 TO 54296:POKEL,0:NEXT
 15 VL(0)=4291:VL(1)=4817:VL(2)=5407:VL(3)=5407:VL(4)=4817
@@ -127,7 +128,8 @@ Change this line for longer sound
 1010 DATA 4817,2
 1020 DATA 5407,4
 9000 DATA 0,0
-=====================================================
+
+
 5 REM "Laughing Clown Song"
 10 FOR L=54272 TO 54296:POKEL,0:NEXT
 15 VL(0)=4291:VL(1)=4817:VL(2)=5407:VL(3)=5407:VL(4)=4817:VL(5)=5728
@@ -165,7 +167,7 @@ Change this line for longer sound
 1020 DATA 5407,4
 1030 DATA 4817,4
 9000 DATA 0,0
-==========================================================
+
 5 REM "Airplane"
 10 SO=54272
 15 FORP=135 TO 255
@@ -173,7 +175,8 @@ Change this line for longer sound
 30 POKESO+1,5:POKESO,P:POKESO+4,33:POKESO+4,32
 35 NEXT
 40 GOTO 15
-=========================================================
+
+
 5 REM "Missile Drop"
 10 SO=54272
 15 FORP=135 TO 255
@@ -182,7 +185,8 @@ Change this line for longer sound
 32 POKESO+4,33:POKESO+4,32
 35 NEXT
 40 GOTO 15
-=========================================================
+
+
 10 REM "Morse Code"
 20 REM
 30 S=54272:WV=129
@@ -199,7 +203,8 @@ VOICE 2:HIGH
 120 FORZ3=1TO49:NEXT
 130 POKES+4,32:POKES+11,20
 140 GOTO35
-==========================================================
+
+
 10 REM RANDOM SOUNDS
 15 REM 7/4/25 BY SCM
 20 REM
@@ -227,7 +232,7 @@ VOICE 2:HIGH
 120 FORZ3=1TO55:NEXT
 130 POKES+4,W1(WR)-1:POKES+1,W1(W2)
 150 GOTO40
-=========================================================
+
 10 REM VIBRATO
 11 REM 7/4/25 - CHATGPT
 12 FORI=54272TO54296:POKEI,0:NEXT

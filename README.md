@@ -93,6 +93,8 @@ Change this line for longer sound
 
 
 5 REM "Alarm"
+6 REM Modified by Stephen Morrow
+8 REM https://www.c64brain.com/
 10 FOR L=54272 TO 54296:POKEL,0:NEXT
 15 VL(0)=4291:VL(1)=4817:VL(2)=5407:VL(3)=5407:VL(4)=4817
 18 FQ(0)=4:FQ(1)=2:FQ(2)=4:FQ(3)=4:FQ(4)=2
@@ -131,6 +133,8 @@ Change this line for longer sound
 
 
 5 REM "Laughing Clown Song"
+6 REM By Stephen Morrow
+8 REM https://www.c64brain.com/
 10 FOR L=54272 TO 54296:POKEL,0:NEXT
 15 VL(0)=4291:VL(1)=4817:VL(2)=5407:VL(3)=5407:VL(4)=4817:VL(5)=5728
 18 FQ(0)=4:FQ(1)=2:FQ(2)=4:FQ(3)=4:FQ(4)=2
@@ -206,8 +210,8 @@ VOICE 2:HIGH
 
 
 10 REM RANDOM SOUNDS
-15 REM 7/4/25 BY SCM
-20 REM
+15 REM 7/4/25 BY Stephen Morrow
+20 REM https://www.c64brain.com/
 30 S=54272:WV=33:W2=129
 32 W1(1)=17:W1(2)=33:W1(3)=65:W1(4)=129:W1(5)=20:W1(6)=40:W1(7)=80:W1(8)=160
 35 FOR X=S TO S+24:POKEX,0:NEXT

@@ -1,7 +1,7 @@
 # basic-sounds
 A small library of Commodore 64 Basic sounds
 
-Basic SID (Sound) Programs
+Basic SID (Sound) Programing
 
 5 REM "Guitar Sound"
 10 POKE 54296,15: REM VOLUME
